@@ -1,0 +1,17 @@
+<mvc:View controllerName="demo.controller.Main"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+  <VBox class="sapUiSmallMargin">
+    <Toolbar>
+      <Title text="Fruits" level="H3"/>
+      <ToolbarSpacer/>
+      <Text id="status" text="Loading…" design="Muted"/>
+    </Toolbar>
+
+    <SearchField width="100%" placeholder="Type to filter…" liveChange=".onSearchLive"/>
+
+    <List id="list" items="{/items}" noDataText="No results">
+      <StandardListItem title="{name}" description="{= ${origin} ? 'Origin: ' + ${origin} : ''}" />
+    </List>
+  </VBox>
+</mvc:View>
